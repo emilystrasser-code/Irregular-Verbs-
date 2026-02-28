@@ -1,0 +1,37 @@
+# Irregular Verbs: Master Mode (Gamer UI Redesign)
+
+The game has been entirely overhauled to feature a high-energy, action-oriented interface inspired by competitive games like Fortnite and Brawl Stars.
+
+## 🌟 Visual Overhaul Highlights
+
+### Mission Control Dashboard
+- **Dark Mode Aesthetic:** Deep Navy background with Electric Blue, Purple, and Neon Orange accents.
+- **Particle & Glow Effects:** A deep animated background with floating gradients and a faint grid texture. 
+- **Player Profile:** A sleek player card currently showing generic stats, but structured for future profile picture/leveling additions. Shows a calculated level based on your total earned coins.
+- **Epic "Enter Arena" Button:** A glowing, pulsing button that triggers an entry flash animation when clicked.
+- **Tournament Leaderboard:** The Top 3 players now feature prominent 🏆 Gold, Silver, and Bronze stylings to encourage high-score chasing.
+
+## 🎮 New Game Modes
+
+Instead of just choosing how many verbs to play, you can now enter different gameplay arenas:
+
+1. 🟢 **Quick Match:** The standard 15-verb game mode.
+2. 🔵 **Survival Mode:** You have **3 Lives** (❤️). Every incorrect answer costs a life. The game ends early if you lose all your lives.
+3. 🟣 **Speed Run:** A **60-Second Timer** starts immediately. Try to get as many correct verbs and coins as possible before the clock hits zero!
+4. 🔴 **Boss Battle:** Skips the normal queue entirely and forces you to face *only* the verbs you have recently answered incorrectly (tracked via LocalStorage).
+
+## ⚔️ Threat Levels (Difficulty)
+
+Difficulty is now selected via power-bar cards:
+- **Rookie:** (Level 1 - Common)
+- **Pro:** (Level 2 - Medium)
+- **Elite:** (Level 3 - Harder)
+- **Legendary:** (Level 4 - Bosses/Mixed)
+
+## 🚀 How to Play
+Since this is a client-side vanilla web app, there is no need for a complex server. 
+
+**Steps to test on your Mac:**
+1. Open Finder and go to: `/Users/emilystrasser/.gemini/antigravity/scratch/irregular-verbs-game/`
+2. Double-click the `index.html` file.
+3. This will open the completely redesigned game directly in your default browser (e.g., Chrome or Safari). Try out the different modes!
